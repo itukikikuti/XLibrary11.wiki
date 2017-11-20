@@ -1,4 +1,4 @@
 [[Home]]
 
 * [[Game]]
-  * [[Loop]]
+* [[Game::Loop]]
