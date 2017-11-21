@@ -1,6 +1,6 @@
 _function_
 ``` C++
-static HWND GetWindow();
+static HWND GetWindow()
 ```
 ### 概要
 アプリケーションのウィンドウのHWNDを取得する。  
