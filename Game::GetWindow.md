@@ -14,7 +14,7 @@ static HWND GetWindow();
 #include "GameLibrary.h"
 using namespace GameLibrary;
 
-int main() {
+int Main() {
     // ウィンドウの座標とサイズの変更
     SetWindowPos(Game::GetWindow(), HWND_TOP, 0, 0, 320, 240, SWP_FRAMECHANGED);
     return 0;
