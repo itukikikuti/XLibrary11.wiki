@@ -10,4 +10,13 @@ static HWND GetWindow();
 ### 戻り値
 アプリケーションのウィンドウのHWND
 ### 例
-なし
+``` C++
+#include "GameLibrary.h"
+using namespace GameLibrary;
+
+int main() {
+    // ウィンドウの座標とサイズの変更
+    SetWindowPos(Game::GetWindow(), HWND_TOP, 0, 0, 320, 240, SWP_FRAMECHANGED);
+    return 0;
+}
+```
