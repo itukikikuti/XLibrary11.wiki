@@ -14,7 +14,7 @@ while文の中に書くことを想定されている。
 #include "GameLibrary.h"
 using namespace GameLibrary;
 
-int main() {
+int Main() {
     while (Game::Loop()) {
         // something
     }
