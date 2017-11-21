@@ -1,6 +1,6 @@
 _function_
 ``` C++
-static bool Loop();
+static bool Loop()
 ```
 ### 概要
 OSからのメッセージの処理、描画、各コンポーネントの更新を行う。  
