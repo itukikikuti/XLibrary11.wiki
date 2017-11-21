@@ -1,6 +1,6 @@
 _class_
 ``` C++
-class GameLibrary::Game;
+class GameLibrary::Game
 ```
 ### 概要
 各コンポーネントの初期化、更新、終了処理を行う。  
