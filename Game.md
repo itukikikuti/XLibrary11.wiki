@@ -4,25 +4,3 @@ _class_
 このクラスのインスタンスは生成できない。
 ### 例
 なし
-
-* [[Game::GetWindow]]
-* [[Game::GetSize]]
-* [[Game::SetSize]]
-* [[Game::GetTitle]]
-* [[Game::SetTitle]]
-* [[Game::SetFullScreen]]
-* [[Game::GetDevice]]
-* [[Game::GetSwapChain]]
-* [[Game::GetDeviceContext]]
-* [[Game::GetRenderTargetView]]
-* [[Game::GetViewMatrix]]
-* [[Game::GetProjectionMatrix]]
-* [[Game::GetMousePosition]]
-* [[Game::GetKey]]
-* [[Game::GetKeyUp]]
-* [[Game::GetKeyDown]]
-* [[Game::GetTime]]
-* [[Game::GetDeltaTime]]
-* [[Game::AddFont]]
-* [[Game::CharToWideString]]
-* [[Game::Loop]]
