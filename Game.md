@@ -28,5 +28,5 @@ class GameLibrary::Game
 <tr><td>[[Game::GetDeltaTime]]</td><td></td></tr>
 <tr><td>[[Game::AddFont]]</td><td></td></tr>
 <tr><td>[[Game::CharToWideString]]</td><td></td></tr>
-<tr><td>[[Game::Loop]]</td><td></td></tr>
+<tr><td>[[Game::Loop]]</td><td>OSからのメッセージの処理、描画、各コンポーネントの更新を行う。while文の中に書くことを想定されている。</td></tr>
 </table>
