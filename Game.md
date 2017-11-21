@@ -8,7 +8,7 @@ class GameLibrary::Game
 ### 例
 なし
 <table>
-<tr><td>[[Game::GetWindow]]</td><td></td></tr>
+<tr><td>[[Game::GetWindow]]</td><td>アプリケーションのウィンドウのHWNDを取得する。ウィンドウが作られていない場合は作成する。</td></tr>
 <tr><td>[[Game::GetSize]]</td><td></td></tr>
 <tr><td>[[Game::SetSize]]</td><td></td></tr>
 <tr><td>[[Game::GetTitle]]</td><td></td></tr>
