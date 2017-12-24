@@ -8,7 +8,7 @@ static HWND GetWindow()
 ### 引数
 なし
 ### 戻り値
-アプリケーションのウィンドウのHWND
+アプリケーションのウィンドウのハンドル
 ### 例
 ``` C++
 #include "GameLibrary.h"
