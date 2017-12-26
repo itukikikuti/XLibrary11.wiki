@@ -1,6 +1,6 @@
 _function_
 ``` C++
-static bool Update()
+static bool Refresh()
 ```
 ### 概要
 OSからのメッセージの処理、描画、各コンポーネントの更新を行う。  
@@ -15,7 +15,7 @@ while文の条件式中に書くことを想定されている。
 using namespace GameLibrary;
 
 int Main() {
-    while (Game::Update()) {
+    while (Game::Refresh()) {
         // something
     }
     return 0;
