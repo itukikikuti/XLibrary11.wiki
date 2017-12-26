@@ -17,7 +17,6 @@ class GameLibrary::Game
 <tr><td>[[Game::GetDevice]]</td><td></td></tr>
 <tr><td>[[Game::GetSwapChain]]</td><td></td></tr>
 <tr><td>[[Game::GetDeviceContext]]</td><td></td></tr>
-<tr><td>[[Game::GetRenderTargetView]]</td><td></td></tr>
 <tr><td>[[Game::GetViewMatrix]]</td><td></td></tr>
 <tr><td>[[Game::GetProjectionMatrix]]</td><td></td></tr>
 <tr><td>[[Game::GetMousePosition]]</td><td></td></tr>
@@ -26,7 +25,7 @@ class GameLibrary::Game
 <tr><td>[[Game::GetKeyDown]]</td><td></td></tr>
 <tr><td>[[Game::GetTime]]</td><td></td></tr>
 <tr><td>[[Game::GetDeltaTime]]</td><td></td></tr>
+<tr><td>[[Game::GetFrameRate]]</td><td></td></tr>
 <tr><td>[[Game::AddFont]]</td><td></td></tr>
-<tr><td>[[Game::CharToWideString]]</td><td></td></tr>
 <tr><td>[[Game::Loop]]</td><td>OSからのメッセージの処理、描画、各コンポーネントの更新を行う。while文の中に書くことを想定されている。</td></tr>
 </table>
