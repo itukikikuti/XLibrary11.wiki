@@ -18,8 +18,8 @@
   * [[Game::GetKeyDown]]
   * [[Game::GetTime]]
   * [[Game::GetDeltaTime]]
+  * [[Game::GetFrameRate]]
   * [[Game::AddFont]]
-  * [[Game::CharToWideString]]
   * [[Game::Refresh]]
 
 [[Template]]
