@@ -10,7 +10,6 @@
   * [[Game::GetDevice]]
   * [[Game::GetSwapChain]]
   * [[Game::GetDeviceContext]]
-  * [[Game::GetRenderTargetView]]
   * [[Game::GetViewMatrix]]
   * [[Game::GetProjectionMatrix]]
   * [[Game::GetMousePosition]]
