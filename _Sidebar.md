@@ -1,6 +1,6 @@
 [[Home]]
 
-* [[Game]]
+* [[Gameクラス]]
   * [[Game::GetWindow]]
   * [[Game::GetSize]]
   * [[Game::SetSize]]
