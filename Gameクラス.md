@@ -5,8 +5,7 @@ class GameLibrary::Game
 ### 概要
 各コンポーネントの初期化、更新、終了処理を行う。  
 このクラスのインスタンスは生成できない。
-### 例
-なし
+### 関数
 <table>
 <tr><td>[[Game::GetWindow]]</td><td>アプリケーションのウィンドウのHWNDを取得する。ウィンドウが作られていない場合は作成する。</td></tr>
 <tr><td>[[Game::GetSize]]</td><td>ウィンドウのサイズを取得する。</td></tr>
@@ -29,3 +28,5 @@ class GameLibrary::Game
 <tr><td>[[Game::AddFont]]</td><td>フォントを追加する。</td></tr>
 <tr><td>[[Game::Refresh]]</td><td>OSからのメッセージの処理、描画、各コンポーネントの更新を行う。while文の中に書くことを想定されている。</td></tr>
 </table>
+### 例
+なし
