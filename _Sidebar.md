@@ -21,6 +21,6 @@
   * [[Game::GetDeltaTime]]
   * [[Game::AddFont]]
   * [[Game::CharToWideString]]
-  * [[Game::Update]]
+  * [[Game::Refresh]]
 
 [[Template]]
