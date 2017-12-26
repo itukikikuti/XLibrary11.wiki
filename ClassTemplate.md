@@ -14,4 +14,5 @@ class GameLibrary::
 
 ### 例
 
-なし
+``` C++
+```
