@@ -1,1 +1,1 @@
-&copy; 2017 Naoki Nakagawa
+&copy; 2017 itukikikuti
