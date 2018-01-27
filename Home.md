@@ -15,3 +15,4 @@
 * Dependency inversion principle（上位のモジュールは下位のモジュールに依存してはならない）
 * You ain't gonna need it（そりゃ必要にならんよ）
 * lazy initialization
+* Resource Acquisition Is Initialization
