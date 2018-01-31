@@ -10,10 +10,7 @@ class GameLibrary::Game
 このクラスのインスタンスは生成できない。
 
 ### 関数
----
-layout: post
-title: My First Blog Post
----
+
 <table>
 <tr><td>[[Game::GetWindow]]</td><td>アプリケーションのウィンドウのHWNDを取得する。ウィンドウが作られていない場合は作成する。</td></tr>
 <tr><td>[[Game::GetSize]]</td><td>ウィンドウのサイズを取得する。</td></tr>
