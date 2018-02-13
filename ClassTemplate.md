@@ -1,7 +1,7 @@
 _class_
 
 ``` C++
-class GameLibrary::
+class XLibrary11::
 ```
 
 ### 概要
