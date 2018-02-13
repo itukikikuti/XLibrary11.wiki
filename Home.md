@@ -10,17 +10,20 @@
 
 ### チュートリアル
 
-以下のソースコードはマウスを左クリックしている間、カーソルの位置に画像が表示されます。
 ``` C++
 #include "XLibrary11.hpp"
-using namespace XLibrary11;
 
 int Main() {
-  Sprite sprite(L"temp.png");
+  // スプライトを画像ファイルから読み込む
+  XLibrary11::Sprite sprite(L"temp.png");
 
-  while (App::Refresh()) {
-    if (App::GetKey(VK_LBUTTON)) {
-      sprite.position = Float3(App::GetMousePosition().x, App::GetMousePosition().y, 0.0f);
+  while (XLibrary11::App::Refresh()) {
+    // 左クリックされていたら
+    if (XLibrary11::App::GetKey(VK_LBUTTON)) {
+      // スプライトをマウスカーソルの位置に移動する
+      sprite.position.x = XLibrary11::App::GetMousePosition().x;
+      sprite.position.y = XLibrary11::App::GetMousePosition().y;
+      // スプライトを描画する
       sprite.Draw();
     }
   }
