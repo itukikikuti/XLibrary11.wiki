@@ -21,5 +21,3 @@
   * [[Game::GetFrameRate]]
   * [[Game::AddFont]]
   * [[Game::Refresh]]
-
-[[Template]]
