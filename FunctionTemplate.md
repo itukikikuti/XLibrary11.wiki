@@ -1,7 +1,6 @@
 _function_
 
 ``` C++
-XLibrary11::
 ```
 
 ### 概要
