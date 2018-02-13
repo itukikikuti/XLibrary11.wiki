@@ -8,9 +8,7 @@ class XLibrary11::
 
 ### 関数
 
-<table>
-<tr><td>[[]]</td><td></td></tr>
-</table>
+* [[]]
 
 ### 例
 
