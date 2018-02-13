@@ -14,15 +14,19 @@
 #include "XLibrary11.hpp"
 
 int Main() {
+
   // スプライトを画像ファイルから読み込む
   XLibrary11::Sprite sprite(L"temp.png");
 
   while (XLibrary11::App::Refresh()) {
+
     // 左クリックされていたら
     if (XLibrary11::App::GetKey(VK_LBUTTON)) {
+
       // スプライトをマウスカーソルの位置に移動する
       sprite.position.x = XLibrary11::App::GetMousePosition().x;
       sprite.position.y = XLibrary11::App::GetMousePosition().y;
+
       // スプライトを描画する
       sprite.Draw();
     }
