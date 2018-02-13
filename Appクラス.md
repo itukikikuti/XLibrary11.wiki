@@ -9,4 +9,4 @@ class XLibrary11::App
 
 ### 関数
 
-* [[App::GetWindowHandle]] HWNDを取得する。
+* [[App::GetWindowHandle]] ウィンドウハンドルを取得する。
