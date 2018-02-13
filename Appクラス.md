@@ -10,3 +10,4 @@ class XLibrary11::App
 ### 関数
 
 * [[App::GetWindowHandle]] ウィンドウハンドルを取得する。
+* [[App::GetWindowMessages]] ウィンドウメッセージのリストを取得する。
