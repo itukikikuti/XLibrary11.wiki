@@ -10,12 +10,13 @@ class XLibrary11::App
 ### 関数
 
 * [[App::GetWindowHandle]] ウィンドウハンドルを取得する。
-* [[App::GetWindowMessages]] ウィンドウメッセージのリストを取得する。
 * [[App::GetWindowSize]] ウィンドウのサイズを取得する。
 * [[App::SetWindowSize]] ウィンドウのサイズを設定する。
 * [[App::GetTitle]] アプリケーションのタイトルを取得する。
 * [[App::SetTitle]] アプリケーションのタイトルを設定する。
 * [[App::SetFullScreen]] ウィンドウの表示を切り替える。
+* [[App::AddProcedure]] ウィンドウプロシージャを実装したクラスを追加する。
+* [[App::RemoveProcedure]] ウィンドウプロシージャを実装したクラスを削除する。
 * [[App::GetGraphicsDevice]] グラフィックスデバイスを取得する。
 * [[App::GetGraphicsContext]] グラフィックスのコンテキストを取得する。
 * [[App::GetGraphicsMemory]] グラフィックスメモリを取得する。
