@@ -10,9 +10,9 @@ class XLibrary11::Material
 ### 関数
 
 * [[Material::Material]] コンストラクタ
-* [[Material::Load]] シェーダファイルを読み込みます。
-* [[Material::SetBuffer]] シェーダで使うコンスタントバッファを設定します。
-* [[Material::SetTexture]] シェーダで使うテクスチャを設定します。
+* [[Material::Load]] シェーダファイルを読み込む。
+* [[Material::SetBuffer]] シェーダで使うコンスタントバッファを設定する。
+* [[Material::SetTexture]] シェーダで使うテクスチャを設定する。
 * [[Material::Attach]] マテリアルを設定する。
 
 ### 例
