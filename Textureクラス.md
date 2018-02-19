@@ -5,12 +5,19 @@ class XLibrary11::Texture
 ```
 
 ### 概要
-テクスチャは、画像を使うためのクラスです。
-画像を読み込んだり、画像を生成したりできます。
 
 ### 関数
 
-* [[Texture::Texture()]]
+* [[Texture::Texture]] コンストラクタ
+* [[Texture::Load]] 画像ファイルを読み込みます。
+* [[Texture::GetSize]] テクスチャのサイズを取得します。
+* [[Texture::SetSize]] テクスチャのサイズを設定します。
+* [[Texture::GetPixel]] 特定の座標のピクセルの色を取得します。
+* [[Texture::SetPixel]] 特定の座標のピクセルの色を設定します。
+* [[Texture::GetPixels]] ピクセルの色を配列で取得します。
+* [[Texture::SetPixels]] ピクセルの色を配列で設定します。
+* [[Texture::Apply]] ピクセルの色の変更を適用します。
+* [[Texture::Attach]] テクスチャをシェーダに設定します。
 
 ### 例
 
