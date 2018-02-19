@@ -9,15 +9,15 @@ class XLibrary11::Texture
 ### 関数
 
 * [[Texture::Texture]] コンストラクタ
-* [[Texture::Load]] 画像ファイルを読み込みます。
-* [[Texture::GetSize]] テクスチャのサイズを取得します。
-* [[Texture::SetSize]] テクスチャのサイズを設定します。
-* [[Texture::GetPixel]] 特定の座標のピクセルの色を取得します。
-* [[Texture::SetPixel]] 特定の座標のピクセルの色を設定します。
-* [[Texture::GetPixels]] ピクセルの色を配列で取得します。
-* [[Texture::SetPixels]] ピクセルの色を配列で設定します。
-* [[Texture::Apply]] ピクセルの色の変更を適用します。
-* [[Texture::Attach]] テクスチャを設定します。
+* [[Texture::Load]] 画像ファイルを読み込む。
+* [[Texture::GetSize]] テクスチャのサイズを取得する。
+* [[Texture::SetSize]] テクスチャのサイズを設定する。
+* [[Texture::GetPixel]] 特定の座標のピクセルの色を取得する。
+* [[Texture::SetPixel]] 特定の座標のピクセルの色を設定する。
+* [[Texture::GetPixels]] ピクセルの色を配列で取得する。
+* [[Texture::SetPixels]] ピクセルの色を配列で設定する。
+* [[Texture::Apply]] ピクセルの色の変更を適用する。
+* [[Texture::Attach]] テクスチャを設定する。
 
 ### 例
 
