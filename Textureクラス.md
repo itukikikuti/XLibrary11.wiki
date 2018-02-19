@@ -17,7 +17,7 @@ class XLibrary11::Texture
 * [[Texture::GetPixels]] ピクセルの色を配列で取得します。
 * [[Texture::SetPixels]] ピクセルの色を配列で設定します。
 * [[Texture::Apply]] ピクセルの色の変更を適用します。
-* [[Texture::Attach]] テクスチャをシェーダに設定します。
+* [[Texture::Attach]] テクスチャを設定します。
 
 ### 例
 
