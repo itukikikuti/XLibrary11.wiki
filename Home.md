@@ -22,11 +22,6 @@ int Main() {
 
     // 左クリックされていたら
     if (XLibrary11::App::GetKey(VK_LBUTTON)) {
-
-      // スプライトをマウスカーソルの位置に移動する
-      sprite.position.x = XLibrary11::App::GetMousePosition().x;
-      sprite.position.y = XLibrary11::App::GetMousePosition().y;
-
       // スプライトを描画する
       sprite.Draw();
     }
