@@ -13,7 +13,7 @@ class XLibrary11::Material
 * [[Material::Load]] シェーダファイルを読み込む。
 * [[Material::SetBuffer]] シェーダで使うコンスタントバッファを設定する。
 * [[Material::SetTexture]] シェーダで使うテクスチャを設定する。
-* [[Material::Attach]] マテリアルを設定する。
+* [[Material::Attach]] マテリアルをグラフィックスAPIに設定する。
 
 ### 例
 
