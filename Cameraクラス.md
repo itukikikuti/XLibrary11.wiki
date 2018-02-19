@@ -7,6 +7,12 @@ class XLibrary11::Camera
 ### 概要
 カメラです。
 
+### 変数
+
+* position カメラの位置
+* angles カメラの角度
+* material ポストプロセス用のマテリアル
+
 ### 関数
 
 * [[Camera::Camera]] コンストラクタ
