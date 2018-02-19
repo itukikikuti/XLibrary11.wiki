@@ -9,9 +9,9 @@ class XLibrary11::Camera
 
 ### 変数
 
-* position カメラの位置
-* angles カメラの角度
-* material ポストプロセス用のマテリアル
+* [[Camera::position]] カメラの位置
+* [[Camera::angles]] カメラの角度
+* [[Camera::material]] ポストプロセス用のマテリアル
 
 ### 関数
 
