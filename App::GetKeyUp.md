@@ -1,11 +1,11 @@
 _function_
 
 ``` C++
-static bool App::GetKey(int VK_CODE);
+static bool App::GetKeyUp(int VK_CODE);
 ```
 
 ### 概要
-特定のキーが取得す入力されているか取得する。
+特定のキーが入力開始した直後か取得する。
 
 ### 引数
 * VK_CODE キーコード
@@ -18,15 +18,15 @@ static bool App::GetKey(int VK_CODE);
 
 ``` C++
 // スペースキー
-if (App::GetKey(VK_SPACE)) {
+if (App::GetKeyUp(VK_SPACE)) {
     // 何かの処理
 }
 // Aキー
-if (App::GetKey('A')) {
+if (App::GetKeyUp('A')) {
     // 何かの処理
 }
 // マウスの左クリック
-if (App::GetKey(VK_LBUTTON)) {
+if (App::GetKeyUp(VK_LBUTTON)) {
     // 何かの処理
 }
 ```
