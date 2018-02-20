@@ -8,7 +8,7 @@ static void App::AddProcedure(Window::Proceedable* const procedure);
 ウィンドウプロシージャを実装したクラスを追加する。
 
 ### 引数
-* procedure プロシージャを実装したクラス
+* procedure 追加するクラス
 
 ### 戻り値
 なし
