@@ -1,11 +1,11 @@
 _function_
 
 ``` C++
-static Float2 App::GetWindowSize();
+static Float2 App::GetWindowSize() const;
 ```
 
 ### 概要
-ウィンドウサイズを取得する。
+ウィンドウのサイズを取得する。
 
 ### 引数
 なし
