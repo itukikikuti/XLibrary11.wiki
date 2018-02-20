@@ -8,7 +8,7 @@ static void App::AddFont(const wchar_t* filePath);
 フォントを追加する。
 
 ### 引数
-* filePath フォントファイル(以下のファイル形式)のパス
+* filePath フォントファイル（以下のファイル形式）のパス
   * .fon
   * .fnt
   * .ttf
