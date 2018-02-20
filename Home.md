@@ -33,14 +33,14 @@ int Main() {
 
 ### クラス
 
-* [[Appクラス]]
-* [[Textureクラス]]
-* [[Materialクラス]]
-* [[Cameraクラス]]
-* [[Meshクラス]]
-* [[Spriteクラス]]
-* [[Textクラス]]
-* [[Voiceクラス]]
+* [[App]]
+* [[Texture]]
+* [[Material]]
+* [[Camera]]
+* [[Mesh]]
+* [[Sprite]]
+* [[Text]]
+* [[Voice]]
 
 ### 拡張ライブラリ
 
