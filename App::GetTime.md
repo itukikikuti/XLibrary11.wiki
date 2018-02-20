@@ -1,7 +1,7 @@
 _function_
 
 ``` C++
-static float App::GetTime() const;
+static float App::GetTime();
 ```
 
 ### 概要
