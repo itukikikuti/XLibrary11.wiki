@@ -14,6 +14,4 @@ static Float2 App::GetMousePosition() const;
 マウスの座標
 
 ### 例
-
-``` C++
-```
+なし
