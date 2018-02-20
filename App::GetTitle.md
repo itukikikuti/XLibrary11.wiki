@@ -1,7 +1,7 @@
 _function_
 
 ``` C++
-static wchar_t* const App::GetTitle() const;
+static wchar_t* const App::GetTitle();
 ```
 
 ### 概要
