@@ -1,7 +1,7 @@
 _function_
 
 ``` C++
-static bool App::GetKey(int VK_CODE);
+static bool App::GetKey(int VK_CODE) const;
 ```
 
 ### 概要
