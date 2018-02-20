@@ -15,9 +15,6 @@ static void App::AddFont(const wchar_t* filePath);
   * .ttc
   * .fot
   * .otf
-  * .mmm
-  * .pfb
-  * .pfm
 
 ### 戻り値
 なし
