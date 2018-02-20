@@ -14,4 +14,7 @@ static void App::SetTitle(const wchar_t* const title);
 なし
 
 ### 例
-なし
+
+``` C++
+App::SetTitle(L"ウィンドウのタイトル");
+```
