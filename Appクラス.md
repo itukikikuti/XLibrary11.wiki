@@ -12,8 +12,8 @@ class XLibrary11::App
 * [[App::GetWindowHandle]] ウィンドウハンドルを取得する。
 * [[App::GetWindowSize]] ウィンドウのサイズを取得する。
 * [[App::SetWindowSize]] ウィンドウのサイズを設定する。
-* [[App::GetTitle]] アプリケーションのタイトルを取得する。
-* [[App::SetTitle]] アプリケーションのタイトルを設定する。
+* [[App::GetWindowTitle]] ウィンドウのタイトルを取得する。
+* [[App::SetWindowTitle]] ウィンドウのタイトルを設定する。
 * [[App::SetFullScreen]] ウィンドウの表示を切り替える。
 * [[App::AddProcedure]] ウィンドウプロシージャを実装したクラスを追加する。
 * [[App::RemoveProcedure]] ウィンドウプロシージャを実装したクラスを削除する。
