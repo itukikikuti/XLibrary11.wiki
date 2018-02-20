@@ -6,6 +6,8 @@ class XLibrary11::Texture
 
 ### 概要
 
+画像を使用するためのクラスです。
+
 ### 関数
 
 * [[Texture::Texture]] コンストラクタ
