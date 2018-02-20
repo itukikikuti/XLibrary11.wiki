@@ -8,6 +8,17 @@
 * [XLibrary11.hpp](https://raw.githubusercontent.com/itukikikuti/XLibrary11/master/XLibrary11.hpp)をダウンロードしてインクルードするだけ。
 * [XModelLibrary11.hpp](https://raw.githubusercontent.com/itukikikuti/XModelLibrary11/master/XModelLibrary11.hpp)をインクルードすればFBXを読み込めます。（「FBX SDK」が必要です。）
 
+### クラス
+
+* [[App]]
+* [[Texture]]
+* [[Material]]
+* [[Camera]]
+* [[Mesh]]
+* [[Sprite]]
+* [[Text]]
+* [[Voice]]
+
 ### チュートリアル
 
 ``` C++
@@ -31,21 +42,10 @@ int Main() {
 }
 ```
 
-### クラス
-
-* [[App]]
-* [[Texture]]
-* [[Material]]
-* [[Camera]]
-* [[Mesh]]
-* [[Sprite]]
-* [[Text]]
-* [[Voice]]
-
 ### 拡張ライブラリ
 
 * [XModelLibrary11](https://github.com/itukikikuti/XModelLibrary11)（FBXを読み込めます。「FBX SDK」が必要です。）
-* ~XPhysicsLibrary11（物理演算を行えます。「Bullet Physics SDK」が必要です。）~
+* ~XPhysicsLibrary11（物理演算を行えます。「Bullet Physics SDK」が必要です。）~ まだ
 
 #### ポリシー
 
