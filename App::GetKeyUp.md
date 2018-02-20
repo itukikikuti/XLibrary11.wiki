@@ -1,7 +1,7 @@
 _function_
 
 ``` C++
-static bool App::GetKeyUp(int VK_CODE) const;
+static bool App::GetKeyUp(int VK_CODE);
 ```
 
 ### 概要
