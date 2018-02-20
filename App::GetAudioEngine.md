@@ -1,7 +1,7 @@
 _function_
 
 ``` C++
-static IXAudio2& const App::GetAudioEngine();
+static IXAudio2& const App::GetAudioEngine() const;
 ```
 
 ### 概要
