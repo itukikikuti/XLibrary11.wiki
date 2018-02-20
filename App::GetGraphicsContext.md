@@ -1,7 +1,7 @@
 _function_
 
 ``` C++
-static ID3D11DeviceContext& const App::GetGraphicsContext() const;
+static ID3D11DeviceContext& const App::GetGraphicsContext();
 ```
 
 ### 概要
