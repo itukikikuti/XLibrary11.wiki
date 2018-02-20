@@ -5,7 +5,7 @@ static void App::SetWindowSize(float width, float height);
 ```
 
 ### 概要
-ウィンドウサイズを設定する。
+ウィンドウのサイズを設定する。
 
 ### 引数
 
