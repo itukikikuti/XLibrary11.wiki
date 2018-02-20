@@ -12,3 +12,6 @@ static HWND App::GetWindowHandle();
 
 ### 戻り値
 ウィンドウハンドル
+
+### 例
+なし
