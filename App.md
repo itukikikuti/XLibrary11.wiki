@@ -20,7 +20,7 @@ class XLibrary11::App
 * [[App::GetGraphicsDevice]] グラフィックスデバイスを取得する。
 * [[App::GetGraphicsContext]] グラフィックスのコンテキストを取得する。
 * [[App::GetGraphicsMemory]] グラフィックスメモリを取得する。
-* [[App::GetAudioEngine]] グラフィックスメモリを取得する。
+* [[App::GetAudioEngine]] オーディオエンジンを取得する。
 * [[App::GetKey]] 特定のキーが取得す入力されているか取得する。
 * [[App::GetKeyUp]] 特定のキーが入力開始した直後か取得する。
 * [[App::GetKeyDown]] 特定のキーが入力終了した直後か取得する。
