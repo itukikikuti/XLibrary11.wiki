@@ -1,7 +1,7 @@
 _function_
 
 ``` C++
-static Float2 App::GetWindowSize() const;
+static Float2 App::GetWindowSize();
 ```
 
 ### 概要
