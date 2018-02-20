@@ -1,7 +1,7 @@
 _function_
 
 ``` C++
-static float App::GetDeltaTime() const;
+static float App::GetDeltaTime();
 ```
 
 ### 概要
