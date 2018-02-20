@@ -18,10 +18,9 @@ class XLibrary11::Text
 
 * [[Text::Text]] コンストラクタ
 * [[Text::SetFont]] フォントを設定する。
+* [[Text::SetPivot]] テキストの中心を設定する。
 * [[Text::GetString]] 文字列を取得する。
 * [[Text::SetString]] 文字列を設定する。
-* [[Text::GetPivot]] テキストの中心を取得する。
-* [[Text::SetPivot]] テキストの中心を設定する。
 * [[Text::Draw]] スプライトを描画する。
 
 ### 例
