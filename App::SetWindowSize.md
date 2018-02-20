@@ -16,4 +16,7 @@ static void App::SetWindowSize(float width, float height);
 なし
 
 ### 例
-なし
+
+``` C++
+App::SetWindowSize(1280.0f, 720.0f);
+```
