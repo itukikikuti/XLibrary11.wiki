@@ -1,32 +1,32 @@
 _function_
 
 ``` C++
-static bool App::GetKey(int VK_CODE);
+static bool App::GetKeyDown(int VK_CODE);
 ```
 
 ### 概要
-特定のキーが取得す入力されているか取得する。
+特定のキーが入力終了した直後か取得する。
 
 ### 引数
 * VK_CODE キーコード
 
 ### 戻り値
-* true 入力されている。
-* false 入力されていない。
+* true 入力終了した直後。
+* false 入力終了した直後ではない。
 
 ### 例
 
 ``` C++
 // スペースキー
-if (App::GetKey(VK_SPACE)) {
+if (App::GetKeyDown(VK_SPACE)) {
     // 何かの処理
 }
 // Aキー
-if (App::GetKey('A')) {
+if (App::GetKeyDown('A')) {
     // 何かの処理
 }
 // マウスの左クリック
-if (App::GetKey(VK_LBUTTON)) {
+if (App::GetKeyDown(VK_LBUTTON)) {
     // 何かの処理
 }
 ```
