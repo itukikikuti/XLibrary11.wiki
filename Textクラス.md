@@ -9,9 +9,10 @@ class XLibrary11::Text
 
 ### 変数
 
-* [[Text::position]] メッシュの位置
-* [[Text::angles]] メッシュの角度
-* [[Text::scale]] メッシュの大きさ
+* [[Text::position]] テキストの位置
+* [[Text::angles]] テキストの角度
+* [[Text::scale]] テキストの大きさ
+* [[Text::color]] テキストの色
 * [[Text::material]] マテリアル
 
 ### 関数
