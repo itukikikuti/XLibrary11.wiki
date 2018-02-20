@@ -11,8 +11,8 @@ static bool App::GetKeyUp(int VK_CODE);
 * VK_CODE キーコード
 
 ### 戻り値
-* true 入力されている。
-* false 入力されていない。
+* true 入力開始した直後。
+* false 入力開始した直後ではない。
 
 ### 例
 
