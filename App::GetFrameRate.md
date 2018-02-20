@@ -1,7 +1,7 @@
 _function_
 
 ``` C++
-static int App::GetFrameRate() const;
+static int App::GetFrameRate();
 ```
 
 ### 概要
