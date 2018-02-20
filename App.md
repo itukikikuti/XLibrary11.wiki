@@ -32,3 +32,6 @@ class XLibrary11::App
 * [[App::GetFrameRate]] 1秒間に何フレーム処理したか取得する。
 * [[App::AddFont]] フォントを追加する。
 * [[App::Refresh]] アプリケーションを更新する。
+
+### 例
+なし
