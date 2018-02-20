@@ -1,7 +1,7 @@
 _function_
 
 ``` C++
-static HWND GetWindowHandle();
+static HWND App::GetWindowHandle();
 ```
 
 ### 概要
