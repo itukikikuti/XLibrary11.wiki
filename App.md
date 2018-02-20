@@ -9,6 +9,7 @@ class XLibrary11::App
 
 ### 関数
 
+* [[App::Refresh]] アプリケーションを更新する。
 * [[App::GetWindowHandle]] ウィンドウハンドルを取得する。
 * [[App::GetWindowSize]] ウィンドウのサイズを取得する。
 * [[App::SetWindowSize]] ウィンドウのサイズを設定する。
@@ -31,7 +32,6 @@ class XLibrary11::App
 * [[App::GetDeltaTime]] 前のフレームから経過した秒数を取得する。
 * [[App::GetFrameRate]] 1秒間に何フレーム処理したか取得する。
 * [[App::AddFont]] フォントを追加する。
-* [[App::Refresh]] アプリケーションを更新する。
 
 ### 例
 なし
