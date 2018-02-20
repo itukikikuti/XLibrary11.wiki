@@ -1,7 +1,7 @@
 _function_
 
 ``` C++
-static IDXGISwapChain& const App::GetGraphicsMemory();
+static IDXGISwapChain& App::GetGraphicsMemory();
 ```
 
 ### 概要
