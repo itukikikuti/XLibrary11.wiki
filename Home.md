@@ -34,7 +34,6 @@ int Main() {
 ### クラス
 
 * [[Appクラス]]
-* [[Geometryクラス]]
 * [[Textureクラス]]
 * [[Materialクラス]]
 * [[Cameraクラス]]
