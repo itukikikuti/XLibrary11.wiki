@@ -1,7 +1,7 @@
 _function_
 
 ``` C++
-static ID3D11Device& const App::GetGraphicsDevice();
+static ID3D11Device& const App::GetGraphicsDevice() const;
 ```
 
 ### 概要
