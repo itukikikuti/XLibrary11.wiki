@@ -9,9 +9,10 @@ class XLibrary11::Sprite
 
 ### 変数
 
-* [[Sprite::position]] メッシュの位置
-* [[Sprite::angles]] メッシュの角度
-* [[Sprite::scale]] メッシュの大きさ
+* [[Sprite::position]] スプライトの位置
+* [[Sprite::angles]] スプライトの角度
+* [[Sprite::scale]] スプライトの大きさ
+* [[Sprite::color]] スプライトの色
 * [[Sprite::texture]] テクスチャ
 * [[Sprite::material]] マテリアル
 
