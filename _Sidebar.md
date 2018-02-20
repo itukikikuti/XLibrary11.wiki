@@ -1,7 +1,6 @@
 [[Home]]
 
 * [[Appクラス]]
-* [[Geometryクラス]]
 * [[Textureクラス]]
 * [[Materialクラス]]
 * [[Cameraクラス]]
