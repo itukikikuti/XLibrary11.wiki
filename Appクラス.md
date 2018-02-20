@@ -12,14 +12,15 @@ class XLibrary11::App
 * [[App::GetWindowHandle]] ウィンドウハンドルを取得する。
 * [[App::GetWindowSize]] ウィンドウのサイズを取得する。
 * [[App::SetWindowSize]] ウィンドウのサイズを設定する。
-* [[App::GetWindowTitle]] ウィンドウのタイトルを取得する。
-* [[App::SetWindowTitle]] ウィンドウのタイトルを設定する。
+* [[App::GetTitle]] ウィンドウのタイトルを取得する。
+* [[App::SetTitle]] ウィンドウのタイトルを設定する。
 * [[App::SetFullScreen]] ウィンドウの表示を切り替える。
 * [[App::AddProcedure]] ウィンドウプロシージャを実装したクラスを追加する。
 * [[App::RemoveProcedure]] ウィンドウプロシージャを実装したクラスを削除する。
 * [[App::GetGraphicsDevice]] グラフィックスデバイスを取得する。
 * [[App::GetGraphicsContext]] グラフィックスのコンテキストを取得する。
 * [[App::GetGraphicsMemory]] グラフィックスメモリを取得する。
+* [[App::GetAudioEngine]] グラフィックスメモリを取得する。
 * [[App::GetKey]] 特定のキーが取得す入力されているか取得する。
 * [[App::GetKeyUp]] 特定のキーが入力開始した直後か取得する。
 * [[App::GetKeyDown]] 特定のキーが入力終了した直後か取得する。
