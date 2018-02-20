@@ -1,7 +1,7 @@
 _function_
 
 ``` C++
-static Float2 App::GetMousePosition() const;
+static Float2 App::GetMousePosition();
 ```
 
 ### 概要
