@@ -18,6 +18,7 @@
 * [[Sprite]]
 * [[Text]]
 * [[Voice]]
+* [[Model]]
 
 ### チュートリアル
 
