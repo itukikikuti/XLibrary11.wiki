@@ -13,7 +13,6 @@ class XLibrary11::Text
 * [[Text::angles]] テキストの角度
 * [[Text::scale]] テキストの大きさ
 * [[Text::color]] テキストの色
-* [[Text::material]] マテリアル
 
 ### 関数
 
@@ -22,6 +21,7 @@ class XLibrary11::Text
 * [[Text::SetPivot]] テキストの中心を設定する。
 * [[Text::GetString]] 文字列を取得する。
 * [[Text::SetString]] 文字列を設定する。
+* [[Text::GetMaterial]] マテリアルを取得する。
 * [[Text::Draw]] スプライトを描画する。
 
 ### 例
