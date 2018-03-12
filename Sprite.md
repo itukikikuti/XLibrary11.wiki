@@ -14,7 +14,6 @@ class XLibrary11::Sprite
 * [[Sprite::scale]] スプライトの大きさ
 * [[Sprite::color]] スプライトの色
 * [[Sprite::texture]] テクスチャ
-* [[Sprite::material]] マテリアル
 
 ### 関数
 
@@ -22,6 +21,7 @@ class XLibrary11::Sprite
 * [[Sprite::Load]] 画像ファイルを読み込む。
 * [[Sprite::GetPivot]] 画像の中心を取得する。
 * [[Sprite::SetPivot]] 画像の中心を設定する。
+* [[Sprite::GetMaterial]] マテリアルを取得する。
 * [[Sprite::Draw]] スプライトを描画する。
 
 ### 例
