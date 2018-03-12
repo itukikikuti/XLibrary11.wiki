@@ -13,7 +13,6 @@ class XLibrary11::Sprite
 * [[Sprite::angles]] スプライトの角度
 * [[Sprite::scale]] スプライトの大きさ
 * [[Sprite::color]] スプライトの色
-* [[Sprite::texture]] テクスチャ
 
 ### 関数
 
