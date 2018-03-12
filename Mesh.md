@@ -21,8 +21,8 @@ class XLibrary11::Mesh
 * [[Mesh::CreateQuad]] 平面を生成する。
 * [[Mesh::CreateCube]] 立方体を生成する。
 * [[Mesh::CreateSphere]] 球を生成する。
-* [[Mesh::Apply]] メッシュの頂点の変更を適用する。
 * [[Mesh::GetMaterial]] マテリアルを取得する。
+* [[Mesh::Apply]] メッシュの頂点の変更を適用する。
 * [[Mesh::Draw]] メッシュを描画する。
 
 ### 例
