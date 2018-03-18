@@ -18,9 +18,8 @@ class XLibrary11::Mesh
 ### 関数
 
 * [[Mesh::Mesh]] コンストラクタ
-* [[Mesh::CreateQuad]] 平面を生成する。
+* [[Mesh::CreatePlane]] 平面を生成する。
 * [[Mesh::CreateCube]] 立方体を生成する。
-* [[Mesh::CreateSphere]] 球を生成する。
 * [[Mesh::GetMaterial]] マテリアルを取得する。
 * [[Mesh::Apply]] メッシュの頂点の変更を適用する。
 * [[Mesh::Draw]] メッシュを描画する。
