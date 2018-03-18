@@ -22,7 +22,7 @@ class XLibrary11::Text
 * [[Text::GetString]] 文字列を取得する。
 * [[Text::SetString]] 文字列を設定する。
 * [[Text::GetMaterial]] マテリアルを取得する。
-* [[Text::Draw]] スプライトを描画する。
+* [[Text::Draw]] テキストを描画する。
 
 ### 例
 
