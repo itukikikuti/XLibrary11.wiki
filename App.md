@@ -16,8 +16,6 @@ class XLibrary11::App
 * [[App::GetTitle]] ウィンドウのタイトルを取得する。
 * [[App::SetTitle]] ウィンドウのタイトルを設定する。
 * [[App::SetFullScreen]] ウィンドウの表示を切り替える。
-* [[App::AddProcedure]] ウィンドウプロシージャを実装したクラスを追加する。
-* [[App::RemoveProcedure]] ウィンドウプロシージャを実装したクラスを削除する。
 * [[App::GetGraphicsDevice]] グラフィックスデバイスを取得する。
 * [[App::GetGraphicsContext]] グラフィックスのコンテキストを取得する。
 * [[App::GetGraphicsSwapChain]] スワップチェインを取得する。
