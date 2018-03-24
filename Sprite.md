@@ -18,6 +18,7 @@ class XLibrary11::Sprite
 
 * [[Sprite::Sprite]] コンストラクタ
 * [[Sprite::Load]] 画像ファイルを読み込む。
+* [[Sprite::Create]] スプライトを作成する。
 * [[Sprite::GetSize]] 画像のサイズを取得する。
 * [[Sprite::SetPivot]] 画像の中心を設定する。
 * [[Sprite::GetMaterial]] マテリアルを取得する。
