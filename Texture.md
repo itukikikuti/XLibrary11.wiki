@@ -11,6 +11,7 @@ class XLibrary11::Texture
 
 * [[Texture::Texture]] コンストラクタ
 * [[Texture::Load]] 画像ファイルを読み込む。
+* [[Texture::Create]] テクスチャを作成する。
 * [[Texture::GetSize]] テクスチャのサイズを取得する。
 * [[Texture::Attach]] テクスチャをグラフィックスAPIに設定する。
 
