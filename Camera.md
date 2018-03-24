@@ -18,9 +18,8 @@ class XLibrary11::Camera
 * [[Camera::Camera]] コンストラクタ
 * [[Camera::SetPerspective]] 透視投影に設定する。
 * [[Camera::SetOrthographic]] 正投影に設定する。
-* [[Camera::GetMaterial]] マテリアルを取得する。
-* [[Camera::Start]] カメラの撮影を開始する。
-* [[Camera::Stop]] カメラの撮影を終了する。
+* [[Camera::SetDepthTest]] 深度テストを行うのかを設定する。
+* [[Camera::Update]] カメラを更新する。
 
 ### 例
 
