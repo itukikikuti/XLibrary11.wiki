@@ -18,6 +18,7 @@ class XLibrary11::Text
 
 * [[Text::Text]] コンストラクタ
 * [[Text::Create]] 文字列、フォント、文字サイズを再設定する。
+* [[Text::GetSize]] テキストの中心を設定する。
 * [[Text::SetPivot]] テキストの中心を設定する。
 * ~~[[Text::GetMaterial]] マテリアルを取得する。~~
 * [[Text::Draw]] テキストを描画する。
