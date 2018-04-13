@@ -24,16 +24,20 @@
 
 ``` C++
 #include "XLibrary11.hpp"
+using namespace XLibrary11;
 
-int Main() {
+int MAIN() {
 
   // スプライトを画像ファイルから読み込む
-  XLibrary11::Sprite sprite(L"temp.png");
+  Sprite sprite(L"temp.png");
 
-  while (XLibrary11::App::Refresh()) {
+  // カメラ
+  Camera camera;
 
+  while (App::Refresh()) {
+    camera.Update();
     // 左クリックされていたら
-    if (XLibrary11::App::GetKey(VK_LBUTTON)) {
+    if (App::GetKey(VK_LBUTTON)) {
       // スプライトを描画する
       sprite.Draw();
     }
