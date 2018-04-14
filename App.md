@@ -5,7 +5,7 @@ class XLibrary11::App
 ```
 
 ### 概要
-アプリケーションを制御するクラスです。
+よく使う機能を集めたクラスです。
 
 ### 関数
 
@@ -19,7 +19,6 @@ class XLibrary11::App
 * [[App::GetGraphicsDevice]] グラフィックスデバイスを取得する。
 * [[App::GetGraphicsContext]] グラフィックスのコンテキストを取得する。
 * [[App::GetGraphicsSwapChain]] スワップチェインを取得する。
-* [[App::GetAudioEngine]] オーディオエンジンを取得する。
 * [[App::GetKey]] 特定のキーが取得す入力されているか取得する。
 * [[App::GetKeyUp]] 特定のキーが入力開始した直後か取得する。
 * [[App::GetKeyDown]] 特定のキーが入力終了した直後か取得する。
